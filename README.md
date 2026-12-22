@@ -1,4 +1,4 @@
-# PDE4431 Coursework 2 — Telescopic Pick-and-Place Manipulator
+# PDE4431 Coursework 2 Telescopic Pick-and-Place Manipulator
  
 **Student:** Afeera Firdoose (MISIS- M00979387) 
 **Module:** PDE4431 Robot Manipulation, Middlesex University Dubai
