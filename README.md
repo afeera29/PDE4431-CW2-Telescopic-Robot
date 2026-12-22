@@ -2,7 +2,7 @@
  
 **Student:** Afeera Firdoose (MISIS- M00979387) 
 **Module:** PDE4431 Robot Manipulation, Middlesex University Dubai
-**Demo video (YouTube):** 
+**Demo video (YouTube):** https://youtu.be/ujTXeKfA3Fg 
 **Language:** Python 3 (NumPy + Matplotlib)
  
 > A 5-joint **R-R-P-R-R** manipulator, designed and tested purely in simulation, that picks three boxes off the floor and places each one on a shelf at a different height and side of the robot. The simulation animates the whole task in 3D and shows the Denavit–Hartenberg table updating live.
